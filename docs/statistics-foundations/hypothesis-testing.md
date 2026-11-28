@@ -1,12 +1,12 @@
 ---
-title: Hypothesis Testing
+title: Hypothesis Testing (A/B)
 parent: Statistics Foundations
 layout: home
 nav_order: 4
 ---
 
-# Hypothesis Testing
-Last Edited: 27/11/2026
+# Hypothesis Testing (A/B)
+Last Edited: 28/11/2026
 
 ### 1. The Ground Work
 
@@ -44,10 +44,15 @@ $$
 
 When our $p$ value is less than or equal to some value $\alpha$, we accept the alternate hypothesis $H_{\alpha}$ and reject the null $H_0$. Typically, $\alpha=0.05$ and so there is a statistically significant different between $Q=288$ and $\mu_Q=256$ in our case.
 
-### 3. A/B Simulation
 
-We can generalised our case study by writing, 
+### 3. Two Sided Tests 
 
-$$
-\hat{Z} = \frac{\sqrt{n}(\hat{Q} - \mu_Q)}{\hat{s}_n} = \frac{R\sqrt{n}}{\lambda}
-$$
+So far we have discussed the one-sided simple hypothesis test. However, in many applications it is relevant to perform the two-sided test where we consider that the effect on the original population mean $\mu$ could have also led to a decrease; not just an increase. In our example, we also consider the possibility that the marketing campaign could have had a negative effect on the average daily sales as part of our alternate hypothesis. Both the possibilities of the campaign having a positive or negative effect are included in $H_{\alpha}$. [...] TBA
+
+### 4. Type I and Type II Errors
+
+There are two types of errors that can occur in hypothesis testing: Type 1 and Type II. They are relatively straight-forward to understand.
+
+- **Type I**: There is truly no statistical significance between the population mean $\mu_Q$ and the sample mean $Q$; no effect. The null hypothesis $H_0$ is true, but it was rejected by the hypothesis test in favour of the alternate hypothesis $H_{\alpha}$. We assign the probability $\alpha$ to this.
+
+- **Type II**: There is a real statistical significance between the population mean $\mu_Q$ and the sample mean $Q$. The null hypothesis $H_0$ is false ($H_{\alpha}$ is true), but has been taken as incorrectly as true by the hypothesis test. We assign the probability $\beta$ to this. [...] TBA

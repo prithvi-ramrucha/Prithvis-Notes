@@ -85,6 +85,8 @@ $$
 E[\hat{S_n^2}] = ... = \frac{(n-1) \sigma^2}{n}
 $$
 
+[...] TBC
+
 ### 3. Using The Estimators
 
 Now that we have established unbiased estimators for the mean and variance of the population using the sample data, 
